@@ -1,0 +1,93 @@
+#d1 {
+    margin-left: 5px;
+    /* border: 2px solid; */
+    height: 250px;
+    width: 250px;
+    /* background-color: black; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    border-radius: 10px;
+
+}
+
+#parent {
+    color: white;
+    background-color: black;
+    margin: 200px auto;
+    border: 2px solid;
+    height: 370px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+button {
+    padding: 15px;
+    height: 45px;
+    width: 50px;
+    font-size: 20px;
+    border-radius: 18%;
+    font-size: 15px;
+    gap: 10px;
+}
+
+#screen {
+    background-color: black;
+    border: none;
+    color: white;
+    height: 38px;
+    width: 240px;
+    border: 2px solid;
+    margin-bottom: 5px;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 20px;
+    border-radius: 15px;
+}
+
+button:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    /* color: orangered; */
+    background-color: chocolate;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: -70%;
+    left: -50%;
+    width: 200%;
+    height: 260%;
+    background: conic-gradient(#ff5f6d, #ffc371, #24c6dc, #514a9d, #ff5f6d, #fbc2eb,
+            #a1c4fd,
+            #c2e9fb,
+            #ff5f6d);
+    animation: rotateBG 20s linear infinite;
+    z-index: -1;
+    /* behind all content */
+}
+
+@keyframes rotateBG {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
